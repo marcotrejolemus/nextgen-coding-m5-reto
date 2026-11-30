@@ -1,0 +1,109 @@
+=================================================================
+EXPERIMENTAL EVIDENCE PACKAGING AND EXPORT
+=================================================================
+Timestamp UTC: 2026-11-30T06:55:01.743625+00:00
+Project directory: /content/m5_reto
+
+--- Original Artifact Integrity ---
+experiments/exp_01/run_02_5151b0e7/PROJECT_INFO.md | PASS
+experiments/exp_01/run_03_c3df20e0/PROJECT_INFO.md | PASS
+experiments/exp_02/run_01_f426df7f/FACTS.txt | PASS
+experiments/exp_02/run_01_f426df7f/SOURCE.txt | PASS
+experiments/exp_02/run_02_2c15e909/SOURCE.txt | PASS
+experiments/exp_02/run_02_92083014/FACTS.txt | PASS
+experiments/exp_02/run_02_92083014/SOURCE.txt | PASS
+experiments/exp_02/run_03_41aec044/FACTS.txt | PASS
+experiments/exp_02/run_03_41aec044/SOURCE.txt | PASS
+experiments/exp_03/run_01_cc2630b9/PROJECT_INFO.md | PASS
+experiments/exp_03/run_02_aa0282ea/PROJECT_INFO.md | PASS
+experiments/exp_03/run_03_0e5a1413/PROJECT_INFO.md | PASS
+experiments/exp_04/run_01_7ec02524/PROJECT_INFO.md | PASS
+experiments/exp_04/run_02_aab0c0e1/PROJECT_INFO.md | PASS
+experiments/exp_04/run_03_7c285b8d/PROJECT_INFO.md | PASS
+experiments/exp_05/run_01_0cf09391/FACTS.txt | PASS
+experiments/exp_05/run_01_0cf09391/SOURCE.txt | PASS
+experiments/exp_05/run_01_e0f797e5/FACTS.txt | PASS
+experiments/exp_05/run_01_e0f797e5/SOURCE.txt | PASS
+experiments/exp_05/run_02_e5f394cb/FACTS.txt | PASS
+experiments/exp_05/run_02_e5f394cb/SOURCE.txt | PASS
+experiments/exp_05/run_03_8ad70187/FACTS.txt | PASS
+experiments/exp_05/run_03_8ad70187/SOURCE.txt | PASS
+experiments/exp_05/run_03_fc71d4f5/FACTS.txt | PASS
+experiments/exp_05/run_03_fc71d4f5/SOURCE.txt | PASS
+
+Original artifacts verified: 25
+Artifact integrity: PASS
+
+--- Creating ZIP Archive ---
+Added: README.md
+Added: charts/FIG_01_Experimental_Reliability.png
+Added: charts/FIG_02_Global_Results_Distribution.png
+Added: charts/FIG_03_Mean_Execution_Time.png
+Added: charts/FIG_04_Token_Consumption.png
+Added: charts/FIG_05_Mitigation_Strategy_Comparison.png
+Added: charts/FIG_06_Error_Recovery_Performance.png
+Added: experiments/exp_01/run_02_5151b0e7/PROJECT_INFO.md
+Added: experiments/exp_01/run_03_c3df20e0/PROJECT_INFO.md
+Added: experiments/exp_02/run_01_f426df7f/FACTS.txt
+Added: experiments/exp_02/run_01_f426df7f/SOURCE.txt
+Added: experiments/exp_02/run_02_2c15e909/SOURCE.txt
+Added: experiments/exp_02/run_02_92083014/FACTS.txt
+Added: experiments/exp_02/run_02_92083014/SOURCE.txt
+Added: experiments/exp_02/run_03_41aec044/FACTS.txt
+Added: experiments/exp_02/run_03_41aec044/SOURCE.txt
+Added: experiments/exp_03/run_01_cc2630b9/PROJECT_INFO.md
+Added: experiments/exp_03/run_02_aa0282ea/PROJECT_INFO.md
+Added: experiments/exp_03/run_03_0e5a1413/PROJECT_INFO.md
+Added: experiments/exp_04/run_01_7ec02524/PROJECT_INFO.md
+Added: experiments/exp_04/run_02_aab0c0e1/PROJECT_INFO.md
+Added: experiments/exp_04/run_03_7c285b8d/PROJECT_INFO.md
+Added: experiments/exp_05/run_01_0cf09391/FACTS.txt
+Added: experiments/exp_05/run_01_0cf09391/SOURCE.txt
+Added: experiments/exp_05/run_01_e0f797e5/FACTS.txt
+Added: experiments/exp_05/run_01_e0f797e5/SOURCE.txt
+Added: experiments/exp_05/run_02_e5f394cb/FACTS.txt
+Added: experiments/exp_05/run_02_e5f394cb/SOURCE.txt
+Added: experiments/exp_05/run_03_8ad70187/FACTS.txt
+Added: experiments/exp_05/run_03_8ad70187/SOURCE.txt
+Added: experiments/exp_05/run_03_fc71d4f5/FACTS.txt
+Added: experiments/exp_05/run_03_fc71d4f5/SOURCE.txt
+Added: reports/EXPERIMENTAL_FINDINGS.md
+Added: reports/EXPERIMENTAL_SUMMARY.md
+Added: results/artifact_inventory.csv
+Added: results/experiment_summary.csv
+Added: results/experimental_findings.csv
+Added: results/experimental_results.csv
+Added: results/summary_metrics.json
+Added: MANIFEST_SHA256.json
+
+--- ZIP Integrity Validation ---
+
+=================================================================
+FINAL EXPERIMENTAL EXPORT SUMMARY
+=================================================================
+Experiments: 5
+Documented executions: 18
+Technical findings: 24
+Original experimental artifacts: 25
+Workspace directories: 18
+Supporting files: 13
+Files included in ZIP: 40
+Original artifact integrity: PASS
+ZIP structure integrity: PASS
+Internal SHA-256 validation: PASS
+Manifest validation: PASS
+Archive contents validation: PASS
+
+ZIP file: /content/m5_reto_exports/M5_OpenHands_Experimental_Evidence.zip
+ZIP size: 808,977 bytes
+ZIP SHA-256: bc5110abf74b648b0022e69a6d59a750c409e8d1f60cec4146393092cd864085
+Checksum file: /content/m5_reto_exports/M5_OpenHands_Experimental_Evidence.sha256
+
+Overall result: PASS
+Cloudflare API calls: 0
+Additional neurons consumed: 0
+=================================================================
+EXPERIMENTAL EVIDENCE EXPORT COMPLETED
+
+Downloading validated evidence package...
+=================================================================

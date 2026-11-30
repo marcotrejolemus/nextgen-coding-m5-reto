@@ -1,0 +1,23 @@
+Generated: FIG_05_Mitigation_Strategy_Comparison.png
+
+Generated: FIG_06_Error_Recovery_Performance.png
+
+=================================================================
+EXPERIMENTAL CHARTS EXPORT SUMMARY
+=================================================================
+FIG_01_Experimental_Reliability.png | 159,532 bytes | PASS
+FIG_02_Global_Results_Distribution.png | 164,422 bytes | PASS
+FIG_03_Mean_Execution_Time.png | 132,521 bytes | PASS
+FIG_04_Token_Consumption.png | 175,420 bytes | PASS
+FIG_05_Mitigation_Strategy_Comparison.png | 176,949 bytes | PASS
+FIG_06_Error_Recovery_Performance.png | 159,682 bytes | PASS
+
+Charts generated: 6
+Charts directory: /content/m5_reto/charts
+Export resolution: 300 DPI
+Overall result: PASS
+Cloudflare API calls: 0
+Additional neurons consumed: 0
+=================================================================
+EXPERIMENTAL CHARTS EXPORT COMPLETED
+=================================================================

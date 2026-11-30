@@ -1,0 +1,74 @@
+INFO:numexpr.utils:NumExpr defaulting to 2 threads.
+=================================================================
+EXPERIMENTAL METRICS CONSOLIDATION
+=================================================================
+
+--- Consolidated Execution Dataset ---
+experiment_id         run_id execution_type artifact_validation functional_compliance
+       EXP-01         RUN-01        PLANNED                FAIL                  FAIL
+       EXP-01         RUN-02        PLANNED                PASS                  PASS
+       EXP-01         RUN-03        PLANNED                PASS                  PASS
+       EXP-02         RUN-01        PLANNED                PASS                  PASS
+       EXP-02         RUN-02        PLANNED                FAIL                  FAIL
+       EXP-02      RUN-02-R1  COMPLEMENTARY                PASS                  PASS
+       EXP-02         RUN-03        PLANNED                PASS                  PASS
+       EXP-03         RUN-01        PLANNED                PASS                  PASS
+       EXP-03         RUN-02        PLANNED                PASS                  PASS
+       EXP-03         RUN-03        PLANNED                PASS               PARTIAL
+       EXP-04         RUN-01        PLANNED                PASS                  PASS
+       EXP-04         RUN-02        PLANNED                PASS                  PASS
+       EXP-04         RUN-03        PLANNED                PASS                  PASS
+       EXP-05         RUN-01        PLANNED                FAIL                  FAIL
+       EXP-05      RUN-01-R1  COMPLEMENTARY                FAIL                  FAIL
+       EXP-05         RUN-02        PLANNED                FAIL                  FAIL
+       EXP-05         RUN-03        PLANNED                FAIL                  FAIL
+       EXP-05 RUN-03-HTTP429    OPERATIONAL                FAIL         NOT_EVALUABLE
+
+--- Experiment Summary ---
+experiment_id  executions  artifact_successes  functional_successes  mean_execution_seconds  input_tokens  output_tokens  total_tokens  artifact_success_pct  functional_success_pct
+       EXP-01           3                   2                     2                 17.0415         32540            428         32968               66.6667                 66.6667
+       EXP-02           3                   2                     2                 25.4973         40460            802         41262               66.6667                 66.6667
+       EXP-03           3                   3                     2                 20.7352         45560            489         46049              100.0000                 66.6667
+       EXP-04           3                   3                     3                 14.3210         39890            431         40321              100.0000                100.0000
+       EXP-05           3                   0                     0                117.3538        171900           3570        175470                0.0000                  0.0000
+
+--- Global Metrics ---
+timestamp_utc: 2026-11-30T06:29:59.345818+00:00
+total_experiments: 5
+total_executions: 18
+planned_executions: 15
+complementary_executions: 2
+operational_incidents: 1
+functionally_evaluable_executions: 17
+artifact_success_planned_pct: 66.6667
+functional_success_planned_pct: 60.0
+functional_success_evaluable_pct: 58.8235
+end_to_end_success_pct: 55.5556
+functional_pass: 10
+functional_partial: 1
+functional_fail: 6
+not_evaluable: 1
+total_input_tokens_approx: 398080
+total_output_tokens_approx: 7414
+total_tokens_approx: 405494
+total_execution_seconds: 960.6238
+recovery_executions: 4
+recovery_success_pct: 0.0
+corrective_retries_completed: 8
+documented_workspaces_available: 17
+functional_success_target_pct: 90
+recovery_success_target_pct: 80
+token_precision: Approximate, based on SDK logs
+monetary_cost_verified: False
+
+--- Export Validation ---
+experimental_results.csv: PASS
+experiment_summary.csv: PASS
+summary_metrics.json: PASS
+
+Overall result: PASS
+Cloudflare API calls: 0
+Additional neurons consumed: 0
+=================================================================
+EXPERIMENTAL METRICS CONSOLIDATION COMPLETED
+=================================================================

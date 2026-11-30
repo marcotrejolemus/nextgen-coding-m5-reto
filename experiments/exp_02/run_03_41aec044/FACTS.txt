@@ -1,0 +1,2 @@
+LINE_COUNT=7
+WORKING_DIRECTORY=/content/m5_reto/experiments/exp_02/run_03_41aec044

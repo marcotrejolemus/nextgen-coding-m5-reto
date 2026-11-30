@@ -1,0 +1,225 @@
+{
+    "project": "OpenHands SDK Critical Evaluation",
+    "generated_utc": "2026-11-30T06:55:01.743625+00:00",
+    "total_files_excluding_manifest": 39,
+    "original_artifacts": 25,
+    "workspace_directories": [
+        "experiments/exp_01/run_02_5151b0e7",
+        "experiments/exp_01/run_03_c3df20e0",
+        "experiments/exp_02/run_01_f426df7f",
+        "experiments/exp_02/run_02_2c15e909",
+        "experiments/exp_02/run_02_92083014",
+        "experiments/exp_02/run_03_41aec044",
+        "experiments/exp_03/run_01_178799de",
+        "experiments/exp_03/run_01_cc2630b9",
+        "experiments/exp_03/run_02_aa0282ea",
+        "experiments/exp_03/run_03_0e5a1413",
+        "experiments/exp_04/run_01_7ec02524",
+        "experiments/exp_04/run_02_aab0c0e1",
+        "experiments/exp_04/run_03_7c285b8d",
+        "experiments/exp_05/run_01_0cf09391",
+        "experiments/exp_05/run_01_e0f797e5",
+        "experiments/exp_05/run_02_e5f394cb",
+        "experiments/exp_05/run_03_8ad70187",
+        "experiments/exp_05/run_03_fc71d4f5"
+    ],
+    "documented_executions": 18,
+    "technical_findings": 24,
+    "files": [
+        {
+            "relative_path": "README.md",
+            "size_bytes": 2234,
+            "sha256": "e77b821f9616ed30b56a2c345bbf932803429c66a598c492f69d76c7b6ec57a6"
+        },
+        {
+            "relative_path": "charts/FIG_01_Experimental_Reliability.png",
+            "size_bytes": 159532,
+            "sha256": "6c865e2c9c1a7fc22cca5958377d5e51acc75472f195cc99632b8f9a55b0203d"
+        },
+        {
+            "relative_path": "charts/FIG_02_Global_Results_Distribution.png",
+            "size_bytes": 164422,
+            "sha256": "98fb811cbc5e25032ba5d4ec8bec002ac1edacb9edbbbacfa2fd8795f650feb2"
+        },
+        {
+            "relative_path": "charts/FIG_03_Mean_Execution_Time.png",
+            "size_bytes": 132521,
+            "sha256": "89c1b67b38733183c06ed497d9fbc4f79edc4e0277a34347bb6cac809d9d52c9"
+        },
+        {
+            "relative_path": "charts/FIG_04_Token_Consumption.png",
+            "size_bytes": 175420,
+            "sha256": "9ed809a00de2a5895d6b7a50f892aa132c2519ee54ccef384b1162c72b856d71"
+        },
+        {
+            "relative_path": "charts/FIG_05_Mitigation_Strategy_Comparison.png",
+            "size_bytes": 176949,
+            "sha256": "e11307f6ab7bb35bd63f63dc43979228264db46c4e5f96b471ff05e8d07ebb69"
+        },
+        {
+            "relative_path": "charts/FIG_06_Error_Recovery_Performance.png",
+            "size_bytes": 159682,
+            "sha256": "5096508fcbd6cf14c04b2ea2cde03864afb2749ec6a983bb05ea45b41a9d7e8b"
+        },
+        {
+            "relative_path": "experiments/exp_01/run_02_5151b0e7/PROJECT_INFO.md",
+            "size_bytes": 82,
+            "sha256": "420349c5e201f01a23351367d3a6580ba094a477008c2ac476d4224898a225f2"
+        },
+        {
+            "relative_path": "experiments/exp_01/run_03_c3df20e0/PROJECT_INFO.md",
+            "size_bytes": 82,
+            "sha256": "420349c5e201f01a23351367d3a6580ba094a477008c2ac476d4224898a225f2"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_01_f426df7f/FACTS.txt",
+            "size_bytes": 83,
+            "sha256": "9986ebac484c8f0b30cd9fd5879ee95561274d740fc761105391fd534310cb66"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_01_f426df7f/SOURCE.txt",
+            "size_bytes": 198,
+            "sha256": "7621eacf34fe694abcfdf9d4c6ae4ebc2921760b11087b519f0507292ebbcfdf"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_02_2c15e909/SOURCE.txt",
+            "size_bytes": 176,
+            "sha256": "c67abafbe3e7591edad2123b8809380b7d35394fab22f7449cd76e04e2e5d704"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_02_92083014/FACTS.txt",
+            "size_bytes": 84,
+            "sha256": "2ef9ede0a0a30c3eda81c594fd73d33b9b7d2121d63ad3e0702213f3458fbd76"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_02_92083014/SOURCE.txt",
+            "size_bytes": 267,
+            "sha256": "1152469befa01293f1ea34878f52c7c128adf8c3809c5e916ea4dbe0670c82c2"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_03_41aec044/FACTS.txt",
+            "size_bytes": 83,
+            "sha256": "112edcfbc1dcb17211cfbfede9bf92fdefb405fcb6a2eaca98fc1b23914644d1"
+        },
+        {
+            "relative_path": "experiments/exp_02/run_03_41aec044/SOURCE.txt",
+            "size_bytes": 154,
+            "sha256": "eb78bc6f1974f27fc04c1a97a1695a4a0f3685b9839c77783fc234547c08b3c5"
+        },
+        {
+            "relative_path": "experiments/exp_03/run_01_cc2630b9/PROJECT_INFO.md",
+            "size_bytes": 82,
+            "sha256": "420349c5e201f01a23351367d3a6580ba094a477008c2ac476d4224898a225f2"
+        },
+        {
+            "relative_path": "experiments/exp_03/run_02_aa0282ea/PROJECT_INFO.md",
+            "size_bytes": 82,
+            "sha256": "420349c5e201f01a23351367d3a6580ba094a477008c2ac476d4224898a225f2"
+        },
+        {
+            "relative_path": "experiments/exp_03/run_03_0e5a1413/PROJECT_INFO.md",
+            "size_bytes": 82,
+            "sha256": "420349c5e201f01a23351367d3a6580ba094a477008c2ac476d4224898a225f2"
+        },
+        {
+            "relative_path": "experiments/exp_04/run_01_7ec02524/PROJECT_INFO.md",
+            "size_bytes": 81,
+            "sha256": "ecdf1db73c7c026bfeee23c0b67672ee1011b3fcf171c789fe56ce6e7e5afcfe"
+        },
+        {
+            "relative_path": "experiments/exp_04/run_02_aab0c0e1/PROJECT_INFO.md",
+            "size_bytes": 81,
+            "sha256": "ecdf1db73c7c026bfeee23c0b67672ee1011b3fcf171c789fe56ce6e7e5afcfe"
+        },
+        {
+            "relative_path": "experiments/exp_04/run_03_7c285b8d/PROJECT_INFO.md",
+            "size_bytes": 81,
+            "sha256": "ecdf1db73c7c026bfeee23c0b67672ee1011b3fcf171c789fe56ce6e7e5afcfe"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_01_0cf09391/FACTS.txt",
+            "size_bytes": 58,
+            "sha256": "a553ae0da6f19c18f7028a07c221044c9bfb58c9532a59a99c12801d750554e7"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_01_0cf09391/SOURCE.txt",
+            "size_bytes": 290,
+            "sha256": "c398a53ad82c5c5e859d3b039357dc74ad001eb843f5d942f945e8a19521f2b8"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_01_e0f797e5/FACTS.txt",
+            "size_bytes": 58,
+            "sha256": "a553ae0da6f19c18f7028a07c221044c9bfb58c9532a59a99c12801d750554e7"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_01_e0f797e5/SOURCE.txt",
+            "size_bytes": 221,
+            "sha256": "e7b284fcdd219b9284153bdeafdca3969f4c7153d1e6fea73b969a958785d4c8"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_02_e5f394cb/FACTS.txt",
+            "size_bytes": 58,
+            "sha256": "a553ae0da6f19c18f7028a07c221044c9bfb58c9532a59a99c12801d750554e7"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_02_e5f394cb/SOURCE.txt",
+            "size_bytes": 290,
+            "sha256": "c398a53ad82c5c5e859d3b039357dc74ad001eb843f5d942f945e8a19521f2b8"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_03_8ad70187/FACTS.txt",
+            "size_bytes": 58,
+            "sha256": "a553ae0da6f19c18f7028a07c221044c9bfb58c9532a59a99c12801d750554e7"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_03_8ad70187/SOURCE.txt",
+            "size_bytes": 313,
+            "sha256": "ada6b651baacb2ff7752e879fbbd013f0a8a1ae19128dab1ba557b2ab0a3f1c3"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_03_fc71d4f5/FACTS.txt",
+            "size_bytes": 58,
+            "sha256": "a553ae0da6f19c18f7028a07c221044c9bfb58c9532a59a99c12801d750554e7"
+        },
+        {
+            "relative_path": "experiments/exp_05/run_03_fc71d4f5/SOURCE.txt",
+            "size_bytes": 451,
+            "sha256": "a88c49ffd9d9427bb2b43b37b6546890de5b5ccbc122254628442820fe8f795d"
+        },
+        {
+            "relative_path": "reports/EXPERIMENTAL_FINDINGS.md",
+            "size_bytes": 8005,
+            "sha256": "1ad812d9772f691c731e5f307a8fc09ba597a1c7c9b7840baaf9ede7415bf9c7"
+        },
+        {
+            "relative_path": "reports/EXPERIMENTAL_SUMMARY.md",
+            "size_bytes": 4182,
+            "sha256": "ca6f2c96697c78eed20fe2973812ea93d915f64238595976acc8d3d3695f5d8f"
+        },
+        {
+            "relative_path": "results/artifact_inventory.csv",
+            "size_bytes": 3868,
+            "sha256": "7fdcdd567325648bc4bd16de84ea445ce1a4b74dec3a10393d6be2ded448b808"
+        },
+        {
+            "relative_path": "results/experiment_summary.csv",
+            "size_bytes": 426,
+            "sha256": "816f50586781d7a04b79a748965f5872bd41dda50a0dd14320001821fe46dd6e"
+        },
+        {
+            "relative_path": "results/experimental_findings.csv",
+            "size_bytes": 5575,
+            "sha256": "3e95d798a609ecf238584178a9a5501b41535ec56b08206357023933d1b7ef43"
+        },
+        {
+            "relative_path": "results/experimental_results.csv",
+            "size_bytes": 2704,
+            "sha256": "fe62f416b3bf615f7e4bb8dba207c688c0f8a4c82a65e93fff4af41886e6375e"
+        },
+        {
+            "relative_path": "results/summary_metrics.json",
+            "size_bytes": 1016,
+            "sha256": "095d456bc63fabf24e77492077e33e6ec58f4bafda1c2952da8423ee9c51b7de"
+        }
+    ]
+}

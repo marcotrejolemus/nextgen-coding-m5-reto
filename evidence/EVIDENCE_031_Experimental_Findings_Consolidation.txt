@@ -1,0 +1,47 @@
+=================================================================
+EXPERIMENTAL FINDINGS CONSOLIDATION
+=================================================================
+
+--- Findings Catalog ---
+ finding_id                                                   title                       evidence
+FINDING-001                                Dependency Compatibility           Environment Baseline
+FINDING-002                          Native Tool Calling Capability Native Tool Calling Smoke Test
+FINDING-003                                     Runtime Persistence               Runtime Recovery
+FINDING-004                               Cost Telemetry Limitation              Experimental Logs
+FINDING-005                                    Textual Tool Calling                EXP-01 / RUN-01
+FINDING-006                             Agent Execution Reliability                         EXP-01
+FINDING-007                 Grounding and Bash Command Substitution                EXP-02 / RUN-01
+FINDING-008     Tool Argument Validation and Error Recovery Failure                EXP-02 / RUN-02
+FINDING-009          Agent Execution Variability and Retry Recovery             EXP-02 / RUN-02-R1
+FINDING-010     Sequential Agent Execution and Resource Consumption                         EXP-03
+FINDING-011 Incomplete Task Validation and False Positive Detection                EXP-03 / RUN-03
+FINDING-012                 Prompt Adherence and Procedural Control                         EXP-04
+FINDING-013                             Premature Action Generation                         EXP-05
+FINDING-014                         Tool Semantic Misinterpretation                         EXP-05
+FINDING-015                             Corrective Feedback Failure                         EXP-05
+FINDING-016                  Deterministic Validation Effectiveness                         EXP-05
+FINDING-017                       Unproductive Resource Consumption                         EXP-05
+FINDING-018                     Error Amplification During Recovery                EXP-05 / RUN-02
+FINDING-019                                Semantic Command Failure                EXP-05 / RUN-02
+FINDING-020                                 False Completion Signal                EXP-05 / RUN-02
+FINDING-021        External Provider Availability and Rate Limiting        EXP-05 / RUN-03-HTTP429
+FINDING-022                Artifact Consistency and Hash Validation             Artifact Inventory
+FINDING-023                          Persistent Defect Verification    Artifact Inventory / EXP-05
+FINDING-024                    Workspace and Execution Traceability             Artifact Inventory
+
+Total findings: 24
+Unique finding IDs: True
+
+--- Export Validation ---
+EXPERIMENTAL_FINDINGS.md | 8,005 bytes | PASS
+EXPERIMENTAL_SUMMARY.md | 4,182 bytes | PASS
+experimental_findings.csv | 5,575 bytes | PASS
+
+Markdown documents generated: 2
+Structured findings CSV generated: 1
+Overall result: PASS
+Cloudflare API calls: 0
+Additional neurons consumed: 0
+=================================================================
+EXPERIMENTAL FINDINGS CONSOLIDATION COMPLETED
+=================================================================

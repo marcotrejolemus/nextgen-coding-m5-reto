@@ -1,0 +1,6 @@
+experiment_id,executions,artifact_successes,functional_successes,mean_execution_seconds,input_tokens,output_tokens,total_tokens,artifact_success_pct,functional_success_pct
+EXP-01,3,2,2,17.0415,32540,428,32968,66.6667,66.6667
+EXP-02,3,2,2,25.4973,40460,802,41262,66.6667,66.6667
+EXP-03,3,3,2,20.7352,45560,489,46049,100.0,66.6667
+EXP-04,3,3,3,14.321,39890,431,40321,100.0,100.0
+EXP-05,3,0,0,117.3538,171900,3570,175470,0.0,0.0
