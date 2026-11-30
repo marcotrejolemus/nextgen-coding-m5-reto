@@ -1,0 +1,27 @@
+=================================================================
+OPENHANDS SDK - IMPORT SMOKE TEST
+=================================================================
++----------------------------------------------------------------------+
+|  OpenHands SDK v1.64.1                                               |
+|                                                                      |
+|  Report a bug: github.com/OpenHands/software-agent-sdk/issues        |
+|  Get help: openhands.dev/joinslack                                   |
+|  Scale up: openhands.dev/product/sdk                                 |
+|                                                                      |
+|  Set OPENHANDS_SUPPRESS_BANNER=1 to hide this message                |
++----------------------------------------------------------------------+
+
+PASS | LLM
+PASS | Agent
+PASS | Conversation
+PASS | Workspace
+PASS | get_default_agent
+PASS | OpenAI
+
+--- Smoke Test Summary ---
+Total components: 6
+Passed: 6
+Failed: 0
+Execution time: 14.0868 seconds
+Overall result: PASS
+=================================================================

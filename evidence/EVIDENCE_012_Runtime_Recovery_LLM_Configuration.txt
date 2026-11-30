@@ -1,0 +1,15 @@
+=================================================================
+OPENHANDS - LLM EXPERIMENTAL CONFIGURATION
+=================================================================
+Provider: Cloudflare Workers AI
+Model: openai/@cf/meta/llama-4-scout-17b-16e-instruct
+Temperature: 0.0
+Maximum iterations: 15
+Usage ID: m5-baseline
+Gateway configured: default
+Native Tool Calling: True
+
+Overall result: PASS
+LLM configuration completed.
+Security: API Token and Account ID not displayed.
+=================================================================
